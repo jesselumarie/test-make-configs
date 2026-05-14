@@ -1,0 +1,17 @@
+{
+  "name": "test-make-configs",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Fixture repos for testing Make bootstrap config success and error states.",
+  "scripts": {
+    "list": "node scripts/cases.mjs list",
+    "materialize": "node scripts/cases.mjs materialize",
+    "test": "node scripts/cases.mjs validate",
+    "validate": "node scripts/cases.mjs validate"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+

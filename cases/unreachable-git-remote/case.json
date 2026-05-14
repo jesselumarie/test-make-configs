@@ -1,0 +1,21 @@
+{
+  "name": "unreachable-git-remote",
+  "description": "Valid-looking repo has an origin remote that points at a missing GitHub repository.",
+  "expected": {
+    "status": "error",
+    "code": "GIT_REMOTE_UNREACHABLE",
+    "messageIncludes": ["origin", "GitHub"]
+  },
+  "assertions": {
+    "figmaConfig": "valid",
+    "pathsExist": ["package.json", "figma.config.json"],
+    "pathsMissing": []
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/missing-bootstrap-fixture-404.git"
+    }
+  }
+}
+

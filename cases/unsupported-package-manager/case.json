@@ -1,0 +1,21 @@
+{
+  "name": "unsupported-package-manager",
+  "description": "Package metadata declares a package manager outside the supported bootstrap set.",
+  "expected": {
+    "status": "error",
+    "code": "UNSUPPORTED_PACKAGE_MANAGER",
+    "messageIncludes": ["deno", "packageManager"]
+  },
+  "assertions": {
+    "figmaConfig": "valid",
+    "pathsExist": ["package.json", "figma.config.json", "deno.lock"],
+    "pathsMissing": ["package-lock.json", "pnpm-lock.yaml", "yarn.lock"]
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
+

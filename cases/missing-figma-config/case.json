@@ -1,0 +1,21 @@
+{
+  "name": "missing-figma-config",
+  "description": "Package metadata exists, but figma.config.json is missing.",
+  "expected": {
+    "status": "error",
+    "code": "FIGMA_CONFIG_NOT_FOUND",
+    "messageIncludes": ["figma.config.json"]
+  },
+  "assertions": {
+    "figmaConfig": "missing",
+    "pathsExist": ["package.json", "package-lock.json"],
+    "pathsMissing": ["figma.config.json"]
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
+

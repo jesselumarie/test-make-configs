@@ -1,0 +1,21 @@
+{
+  "name": "invalid-code-connect-config",
+  "description": "figma.config.json parses, but codeConnect uses invalid field types.",
+  "expected": {
+    "status": "error",
+    "code": "CODE_CONNECT_CONFIG_INVALID",
+    "messageIncludes": ["codeConnect", "include"]
+  },
+  "assertions": {
+    "figmaConfig": "invalid-shape",
+    "pathsExist": ["package.json", "figma.config.json"],
+    "pathsMissing": []
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
+

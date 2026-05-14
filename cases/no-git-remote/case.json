@@ -1,0 +1,21 @@
+{
+  "name": "no-git-remote",
+  "description": "Valid-looking repo is a Git checkout, but has no origin remote.",
+  "expected": {
+    "status": "error",
+    "code": "GIT_REMOTE_NOT_FOUND",
+    "messageIncludes": ["origin", "remote"]
+  },
+  "assertions": {
+    "figmaConfig": "valid",
+    "pathsExist": ["package.json", "figma.config.json"],
+    "pathsMissing": []
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": null
+    }
+  }
+}
+

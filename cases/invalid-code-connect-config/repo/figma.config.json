@@ -1,0 +1,10 @@
+{
+  "codeConnect": {
+    "include": "src/figma/**/*",
+    "parser": "react",
+    "paths": {
+      "ui": "src/ui"
+    }
+  }
+}
+

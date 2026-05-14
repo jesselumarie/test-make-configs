@@ -1,0 +1,17 @@
+{
+  "codeConnect": {
+    "include": ["src/ui/**/*", "src/figma/**/*"],
+    "exclude": [],
+    "parser": "react",
+    "importPaths": {
+      "ui/*": "ui"
+    },
+    "paths": {
+      "ui": ["src/ui"]
+    },
+    "documentUrlSubstitutions": {
+      "<FIGMA_BUTTON>": "https://figma.com/design/J0KLPKXiONDRssXD1AX9Oi?node-id=4185-3778"
+    }
+  }
+}
+

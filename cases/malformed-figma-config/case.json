@@ -1,0 +1,21 @@
+{
+  "name": "malformed-figma-config",
+  "description": "figma.config.json exists, but contains invalid JSON.",
+  "expected": {
+    "status": "error",
+    "code": "FIGMA_CONFIG_PARSE_ERROR",
+    "messageIncludes": ["figma.config.json", "JSON"]
+  },
+  "assertions": {
+    "figmaConfig": "malformed",
+    "pathsExist": ["package.json", "figma.config.json"],
+    "pathsMissing": []
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
+

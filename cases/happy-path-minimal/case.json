@@ -1,0 +1,25 @@
+{
+  "name": "happy-path-minimal",
+  "description": "Minimal SDS-like React repository with valid package metadata, figma.config.json, and one Code Connect file.",
+  "expected": {
+    "status": "success"
+  },
+  "assertions": {
+    "figmaConfig": "valid",
+    "pathsExist": [
+      "package.json",
+      "package-lock.json",
+      "figma.config.json",
+      "src/ui/Button.tsx",
+      "src/figma/Button.figma.tsx"
+    ],
+    "pathsMissing": []
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
+
