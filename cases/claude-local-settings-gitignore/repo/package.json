@@ -1,0 +1,18 @@
+{
+  "name": "claude-local-settings-gitignore",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "storybook": "storybook dev -p 6006 --no-open",
+    "storybook:build": "storybook build --output-dir dist/storybook"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "^1.3.10",
+    "@storybook/react-vite": "^8.6.12",
+    "@types/react": "^18.2.15",
+    "react": "^18.2.0",
+    "typescript": "^5.0.2",
+    "vite": "^6.3.5"
+  }
+}
