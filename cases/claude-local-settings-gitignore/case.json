@@ -1,0 +1,24 @@
+{
+  "name": "claude-local-settings-gitignore",
+  "description": "Valid-looking repo with an existing .gitignore that does not ignore Claude local settings yet.",
+  "expected": {
+    "status": "success"
+  },
+  "assertions": {
+    "figmaConfig": "valid",
+    "pathsExist": [
+      ".gitignore",
+      "package.json",
+      "figma.config.json",
+      "src/ui/Button.tsx",
+      "src/figma/Button.figma.tsx"
+    ],
+    "pathsMissing": [".claude/settings.local.json"]
+  },
+  "materialize": {
+    "git": {
+      "init": true,
+      "remote": "https://github.com/jesselumarie/test-make-configs.git"
+    }
+  }
+}
